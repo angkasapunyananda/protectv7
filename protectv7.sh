@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 REMOTE_PATH="/var/www/pterodactyl/app/Http/Controllers/Api/Client/Servers/FileController.php"
@@ -58,7 +59,7 @@ class FileController extends ClientApiController
         }
 
         if ($server->owner_id !== $user->id) {
-            abort(403, '𝚂𝙴𝚁𝚅𝙴𝚁 𝙸𝙽𝙸 𝙱𝚄𝙺𝙰𝙽 𝙼𝙸𝙻𝙸𝙺 𝙰𝙽𝙳𝙰. 𝙰𝙽𝙶𝙺𝙰𝚂𝙰 𝙿𝚁𝙾𝚃𝙴𝙲𝚃 𝙰𝙽𝚃𝙸 𝙰𝙺𝚂𝙴𝚂 𝙿𝙰𝙽𝙴𝙻 𝙽𝙾 𝚄𝚂𝙴𝚁 𝙰𝙲𝚃𝙸𝚅𝙴');
+            abort(403, '𝚂𝙴𝚁𝚅𝙴𝚁 𝙸𝙽𝙸 𝙱𝚄𝙺𝙰𝙽 𝙼𝙸𝙻𝙸𝙺 𝙻𝚄 𝙳𝙾𝙽𝙶𝙾. 𝙰𝙽𝙶𝙺𝙰𝚂𝙰 𝙿𝚁𝙾𝚃𝙴𝙲𝚃 𝙰𝙽𝚃𝙸 𝚅𝙸𝙴𝚆 𝙼𝙴𝙽𝚄 𝙵𝙸𝙻𝙴 𝙰𝙲𝚃𝙸𝚅𝙴');
         }
     }
 
